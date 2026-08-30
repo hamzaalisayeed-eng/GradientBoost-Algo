@@ -1,0 +1,28 @@
+# Secrets — API keys live in .env, never commit them
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+venv/
+.venv/
+
+# Data files
+data/
+
+# Logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Charts (reproducible, don't need to store)
+charts/
+
+# VS Code settings
+.vscode/
