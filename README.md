@@ -1,4 +1,4 @@
-# QuantAlgo — A Beginner Algorithmic Trading Project
+# GradientBoost-Algo — A Beginner Algorithmic Trading Project
 
 A hands-on, end-to-end **machine-learning algorithmic trading project in Python**, built while
 learning how a systematic trading strategy actually comes together — from raw market data all the
@@ -15,7 +15,7 @@ using a classic **Opening Range Breakout + Dow Theory trend structure** idea, th
 
 ## What it does
 
-The project is organized as four phases, mirroring how a real quant strategy gets developed:
+The project is organized as four phases:
 
 1. **Data & indicators** — Pulls ~2 years of hourly OHLCV bars from Yahoo Finance (`yfinance`),
    cleans them, and adds moving averages, ATR, RSI, and swing-point detection.
